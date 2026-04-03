@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep -l \"ByValArray\\\\|ByValTStr\\\\|LPTStr\\\\|enum\\\\|R8\\\\|R4\\\\|ulong\\\\|long \" \"C:/Users/suble/Desktop/int2/project/nex1-kafka/0402/Downloads/INF_SS3_Decompile/INF_SS3.Core/Messages/\"*MsgDefine.cs)",
+      "Bash(grep -E \"^-.*MsgDefine\\\\.cs$\")",
+      "Bash(cargo build:*)",
+      "Bash(cargo run:*)"
+    ]
+  }
+}
