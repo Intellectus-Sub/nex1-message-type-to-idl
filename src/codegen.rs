@@ -66,10 +66,10 @@ pub fn generate_idl(enums: &[CSharpEnum], structs: &[CSharpStruct]) -> String {
     output.push_str(&generate_small_header(structs));
     output.push('\n');
 
-    // 3. Sub-struct 출력 (Header 제외 - LargeHeader/SmallHeader로 대체됨)
+    // 3. Sub-struct 출력 (Header 포함 - Composite 메시지에서 참조)
     let sub_structs: Vec<&CSharpStruct> = structs
         .iter()
-        .filter(|s| s.header_type == HeaderType::SubStruct && s.name != "Header")
+        .filter(|s| s.header_type == HeaderType::SubStruct)
         .collect();
 
     for s in &sub_structs {
